@@ -1,25 +1,271 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Shreetej's Website</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreetej | STEM Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f6f9;
+            color: #263238;
+            line-height: 1.6;
+        }
+
+        header {
+            background-color: #172b4d;
+            color: white;
+            padding: 18px 8%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+        }
+
+        header h2 {
+            font-size: 22px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 18px;
+            font-size: 14px;
+        }
+
+        nav a:hover {
+            color: #8ed1fc;
+        }
+
+        .hero {
+            padding: 65px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 35px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+            min-width: 250px;
+        }
+
+        .hero-text h1 {
+            font-size: 38px;
+            color: #172b4d;
+            margin-bottom: 12px;
+        }
+
+        .hero-text p {
+            font-size: 17px;
+            max-width: 550px;
+        }
+
+        .profile-photo {
+            width: 220px;
+            height: 220px;
+            object-fit: cover;
+            border-radius: 50%;
+            border: 5px solid white;
+            box-shadow: 0 3px 12px #00000020;
+        }
+
+        section {
+            padding: 45px 8%;
+        }
+
+        section h2 {
+            color: #172b4d;
+            margin-bottom: 20px;
+            font-size: 26px;
+        }
+
+        .white-section {
+            background-color: white;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background-color: white;
+            padding: 22px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px #00000010;
+        }
+
+        .card h3 {
+            color: #1769aa;
+            margin-bottom: 10px;
+        }
+
+        .interests {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .tag {
+            background-color: #e2edf8;
+            color: #174b78;
+            padding: 9px 16px;
+            border-radius: 20px;
+        }
+
+        footer {
+            background-color: #172b4d;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 14px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                gap: 12px;
+            }
+
+            nav a {
+                margin-left: 0;
+                margin-right: 12px;
+            }
+
+            .hero {
+                text-align: center;
+                justify-content: center;
+            }
+
+            .hero-text h1 {
+                font-size: 30px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
-    <h1>Welcome to My Website!</h1>
+    <header>
+        <h2>Shreetej's Portfolio</h2>
 
-    <p>Hello! My name is Shreetej.</p>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#interests">Interests</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+        </nav>
+    </header>
 
-    <h2>About Me</h2>
-    <p>I am an 8th grade student who loves
-       science, mathematics and coding.</p>
+    <div class="hero" id="about">
 
-    <h2>My Hobbies</h2>
-    <ul>
-        <li>Coding</li>
-        <li>Playing games</li>
-        <li>Science experiments</li>
-        <li>Learning technology</li>
-    </ul>
+        <div class="hero-text">
+            <h1>Hello, I'm Shreetej!</h1>
+
+            <p>
+                I am an 8th-grade student who enjoys exploring
+                technology, automobiles, robotics, and engineering.
+                I like building things, experimenting with new ideas,
+                and learning how things work.
+            </p>
+        </div>
+
+        <img src="profile.jpg"
+             alt="My profile photo"
+             class="profile-photo">
+
+    </div>
+
+    <section class="white-section" id="interests">
+
+        <h2>My Interests</h2>
+
+        <div class="interests">
+            <span class="tag">Automobiles</span>
+            <span class="tag">Robotics</span>
+            <span class="tag">STEM</span>
+            <span class="tag">Engineering</span>
+            <span class="tag">Technology</span>
+            <span class="tag">Building Models</span>
+        </div>
+
+    </section>
+
+    <section id="projects">
+
+        <h2>My STEM Projects</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Obstacle-Avoiding Car</h3>
+                <p>
+                    Building a small robotic car that detects
+                    obstacles and changes direction to avoid them.
+                </p>
+                <p><strong>Status:</strong> Planned</p>
+            </div>
+
+            <div class="card">
+                <h3>Bridge Building</h3>
+                <p>
+                    Exploring how different bridge designs
+                    support weight and improve strength.
+                </p>
+                <p><strong>Status:</strong> Planned</p>
+            </div>
+
+            <div class="card">
+                <h3>Smart Home Model</h3>
+                <p>
+                    Exploring how technology can make homes
+                    smarter and more energy efficient.
+                </p>
+                <p><strong>Status:</strong> Planned</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="white-section" id="skills">
+
+        <h2>Skills I'm Learning</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Problem Solving</h3>
+                <p>Learning to identify problems and find solutions.</p>
+            </div>
+
+            <div class="card">
+                <h3>Engineering</h3>
+                <p>Learning how machines, structures, and vehicles work.</p>
+            </div>
+
+            <div class="card">
+                <h3>Technology</h3>
+                <p>Exploring computers, robotics, and digital tools.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <footer>
+        <p>My STEM Learning Journey | Shreetej</p>
+    </footer>
 
 </body>
 </html>
