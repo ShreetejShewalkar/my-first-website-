@@ -2,270 +2,598 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Shreetej | STEM Portfolio</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+<title>Shreetej | STEM Portfolio</title>
 
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f6f9;
-            color: #263238;
-            line-height: 1.6;
-        }
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-        header {
-            background-color: #172b4d;
-            color: white;
-            padding: 18px 8%;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            flex-wrap: wrap;
-        }
+html {
+    scroll-behavior: smooth;
+}
 
-        header h2 {
-            font-size: 22px;
-        }
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    color: #263238;
+    line-height: 1.6;
+}
 
-        nav a {
-            color: white;
-            text-decoration: none;
-            margin-left: 18px;
-            font-size: 14px;
-        }
+/* HEADER */
 
-        nav a:hover {
-            color: #8ed1fc;
-        }
+header {
+    background: #172b4d;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
 
-        .hero {
-            padding: 65px 8%;
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            gap: 35px;
-            flex-wrap: wrap;
-        }
+header h2 {
+    font-size: 23px;
+}
 
-        .hero-text {
-            flex: 1;
-            min-width: 250px;
-        }
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 15px;
+}
 
-        .hero-text h1 {
-            font-size: 38px;
-            color: #172b4d;
-            margin-bottom: 12px;
-        }
+nav a:hover {
+    color: #8ed1fc;
+}
 
-        .hero-text p {
-            font-size: 17px;
-            max-width: 550px;
-        }
+/* HERO SECTION */
 
-        .profile-photo {
-            width: 220px;
-            height: 220px;
-            object-fit: cover;
-            border-radius: 75%;
-            border: 5px solid white;
-            box-shadow: 0 3px 12px #00000020;
-        }
+.hero {
+    padding: 75px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+}
 
-        section {
-            padding: 45px 8%;
-        }
+.hero-text {
+    flex: 1;
+    min-width: 260px;
+}
 
-        section h2 {
-            color: #172b4d;
-            margin-bottom: 20px;
-            font-size: 26px;
-        }
+.hero-text h1 {
+    font-size: 42px;
+    color: #172b4d;
+    margin-bottom: 15px;
+}
 
-        .white-section {
-            background-color: white;
-        }
+.hero-text h3 {
+    color: #1769aa;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
 
-        .cards {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
-        }
+.hero-text p {
+    font-size: 17px;
+    max-width: 570px;
+}
 
-        .card {
-            background-color: white;
-            padding: 22px;
-            border-radius: 10px;
-            box-shadow: 0 2px 10px #00000010;
-        }
+.profile-photo {
+    width: 230px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 5px solid white;
+    box-shadow: 0 4px 15px #00000020;
+}
 
-        .card h3 {
-            color: #1769aa;
-            margin-bottom: 10px;
-        }
+/* GENERAL SECTIONS */
 
-        .interests {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 12px;
-        }
+section {
+    padding: 55px 8%;
+}
 
-        .tag {
-            background-color: #e2edf8;
-            color: #174b78;
-            padding: 9px 16px;
-            border-radius: 20px;
-        }
+.white-section {
+    background: white;
+}
 
-        footer {
-            background-color: #172b4d;
-            color: white;
-            text-align: center;
-            padding: 20px;
-            font-size: 14px;
-        }
+.section-heading {
+    color: #172b4d;
+    font-size: 29px;
+    margin-bottom: 10px;
+}
 
-        @media (max-width: 600px) {
-            header {
-                gap: 12px;
-            }
+.section-description {
+    color: #65727e;
+    margin-bottom: 30px;
+}
 
-            nav a {
-                margin-left: 0;
-                margin-right: 12px;
-            }
+/* INTERESTS */
 
-            .hero {
-                text-align: center;
-                justify-content: center;
-            }
+.interests {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
 
-            .hero-text h1 {
-                font-size: 30px;
-            }
-        }
-    </style>
+.tag {
+    background: #e2edf8;
+    color: #174b78;
+    padding: 10px 18px;
+    border-radius: 25px;
+    font-size: 15px;
+}
+
+/* PROJECT GALLERY */
+
+.project-section {
+    background: #f4f6f9;
+}
+
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-bottom: 25px;
+}
+
+.project-controls {
+    display: flex;
+    gap: 12px;
+}
+
+.arrow {
+    width: 43px;
+    height: 43px;
+    border: none;
+    border-radius: 50%;
+    background: #172b4d;
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.arrow:hover {
+    background: #1769aa;
+    transform: scale(1.08);
+}
+
+.project-gallery {
+    display: flex;
+    gap: 22px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    padding: 8px 3px 22px;
+    scrollbar-width: none;
+}
+
+.project-gallery::-webkit-scrollbar {
+    display: none;
+}
+
+.project-card {
+    flex: 0 0 310px;
+    background: white;
+    border-radius: 13px;
+    overflow: hidden;
+    box-shadow: 0 3px 14px #00000012;
+    scroll-snap-align: start;
+    transition: transform 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+}
+
+.project-image {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+    background: #dce7f1;
+}
+
+.project-content {
+    padding: 22px;
+}
+
+.project-content h3 {
+    color: #1769aa;
+    margin-bottom: 10px;
+    font-size: 20px;
+}
+
+.project-content p {
+    font-size: 14px;
+    color: #596773;
+    margin-bottom: 16px;
+}
+
+.project-link {
+    display: inline-block;
+    color: #1769aa;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+.gallery-hint {
+    text-align: center;
+    color: #65727e;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+/* SKILLS */
+
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.skill-card {
+    background: white;
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: 0 2px 10px #00000010;
+}
+
+.skill-card h3 {
+    color: #1769aa;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+
+footer {
+    background: #172b4d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav a {
+        margin: 0 7px;
+        font-size: 13px;
+    }
+
+    .hero {
+        text-align: center;
+        justify-content: center;
+        padding: 50px 8%;
+    }
+
+    .hero-text h1 {
+        font-size: 32px;
+    }
+
+    .profile-photo {
+        width: 190px;
+        height: 190px;
+    }
+
+    .project-card {
+        flex-basis: 85%;
+    }
+
+    .project-header {
+        align-items: flex-start;
+    }
+}
+</style>
 </head>
 
 <body>
 
-    <header>
-        <h2>Shreetej's Portfolio</h2>
+<!-- HEADER -->
 
-        <nav>
-            <a href="#about">About</a>
-            <a href="#interests">Interests</a>
-            <a href="#projects">Projects</a>
-            <a href="#skills">Skills</a>
-        </nav>
-    </header>
+<header>
+    <h2>Shreetej's Portfolio</h2>
 
-    <div class="hero" id="about">
+    <nav>
+        <a href="#about">About</a>
+        <a href="#interests">Interests</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+    </nav>
+</header>
 
-        <div class="hero-text">
-            <h1>Hello, I'm Shreetej!</h1>
+<!-- ABOUT ME -->
 
-            <p>
-                I am an 8th-grade student who enjoys exploring
-                technology, automobiles, robotics, and engineering.
-                I like building things, experimenting with new ideas,
-                and learning how things work.
-            </p>
-        </div>
+<div class="hero" id="about">
 
-        <img src="shreetej_pic.jpeg"
-             alt="My profile photo"
-             class="profile-photo">
+    <div class="hero-text">
+
+        <h1>Hello, I'm Shreetej!</h1>
+
+        <h3>Student | STEM Explorer | Future Engineer</h3>
+
+        <p>
+            I am an 8th-grade student who enjoys exploring
+            technology, automobiles, robotics, and engineering.
+            I like building things, experimenting with new ideas,
+            solving problems, and discovering how things work.
+            This portfolio showcases my STEM projects and my
+            journey as a young learner.
+        </p>
 
     </div>
 
-    <section class="white-section" id="interests">
+    <img src="shreetej_pic.jpeg"
+         alt="Shreetej's profile photo"
+         class="profile-photo">
 
-        <h2>My Interests</h2>
+</div>
 
-        <div class="interests">
-            <span class="tag">Automobiles</span>
-            <span class="tag">Robotics</span>
-            <span class="tag">STEM</span>
-            <span class="tag">Engineering</span>
-            <span class="tag">Technology</span>
-            <span class="tag">Building Models</span>
+<!-- INTERESTS -->
+
+<section class="white-section" id="interests">
+
+    <h2 class="section-heading">My Interests</h2>
+
+    <p class="section-description">
+        Things I enjoy learning and exploring.
+    </p>
+
+    <div class="interests">
+        <span class="tag">Automobiles</span>
+        <span class="tag">Robotics</span>
+        <span class="tag">STEM</span>
+        <span class="tag">Engineering</span>
+        <span class="tag">Technology</span>
+        <span class="tag">Building Models</span>
+        <span class="tag">Problem Solving</span>
+    </div>
+
+</section>
+
+<!-- PROJECTS SLIDING GALLERY -->
+
+<section class="project-section" id="projects">
+
+    <div class="project-header">
+
+        <div>
+            <h2 class="section-heading">My STEM Projects</h2>
+
+            <p class="section-description">
+                Explore some of my hands-on projects and experiments.
+            </p>
         </div>
 
-    </section>
+        <div class="project-controls">
 
-    <section id="projects">
+            <button class="arrow"
+                    onclick="slideProjects(-1)"
+                    aria-label="Previous projects">
+                &#8592;
+            </button>
 
-        <h2>My STEM Projects</h2>
+            <button class="arrow"
+                    onclick="slideProjects(1)"
+                    aria-label="Next projects">
+                &#8594;
+            </button>
 
-        <div class="cards">
+        </div>
 
-            <div class="card">
+    </div>
+
+    <div class="project-gallery" id="projectGallery">
+
+        <!-- PROJECT 1 -->
+
+        <div class="project-card">
+
+            <img src="obstacle-car.jpg"
+                 alt="Obstacle avoiding car project"
+                 class="project-image">
+
+            <div class="project-content">
+
                 <h3>Obstacle-Avoiding Car</h3>
+
                 <p>
-                    Building a small robotic car that detects
-                    obstacles and changes direction to avoid them.
+                    A robotic car designed to detect obstacles
+                    and change direction to avoid collisions.
+                    Exploring sensors, motors, and automation.
                 </p>
-                <p><strong>Status:</strong> Planned</p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
             </div>
 
-            <div class="card">
+        </div>
+
+        <!-- PROJECT 2 -->
+
+        <div class="project-card">
+
+            <img src="bridge.jpg"
+                 alt="Bridge building project"
+                 class="project-image">
+
+            <div class="project-content">
+
                 <h3>Bridge Building</h3>
+
                 <p>
-                    Exploring how different bridge designs
-                    support weight and improve strength.
+                    Exploring different bridge structures
+                    and investigating how shape, materials,
+                    and design affect strength.
                 </p>
-                <p><strong>Status:</strong> Planned</p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
             </div>
 
-            <div class="card">
+        </div>
+
+        <!-- PROJECT 3 -->
+
+        <div class="project-card">
+
+            <img src="smart-home.jpg"
+                 alt="Smart home model"
+                 class="project-image">
+
+            <div class="project-content">
+
                 <h3>Smart Home Model</h3>
+
                 <p>
                     Exploring how technology can make homes
-                    smarter and more energy efficient.
+                    smarter, more efficient, and easier to manage.
                 </p>
-                <p><strong>Status:</strong> Planned</p>
+
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
             </div>
 
         </div>
 
-    </section>
+        <!-- ADD MORE PROJECTS BELOW -->
 
-    <section class="white-section" id="skills">
+        <div class="project-card">
 
-        <h2>Skills I'm Learning</h2>
+            <img src="project4.jpg"
+                 alt="My fourth STEM project"
+                 class="project-image">
 
-        <div class="cards">
+            <div class="project-content">
 
-            <div class="card">
-                <h3>Problem Solving</h3>
-                <p>Learning to identify problems and find solutions.</p>
-            </div>
+                <h3>My Next Project</h3>
 
-            <div class="card">
-                <h3>Engineering</h3>
-                <p>Learning how machines, structures, and vehicles work.</p>
-            </div>
+                <p>
+                    Add a description of another project,
+                    experiment, or model you have completed.
+                </p>
 
-            <div class="card">
-                <h3>Technology</h3>
-                <p>Exploring computers, robotics, and digital tools.</p>
+                <a href="#" class="project-link">
+                    View Project →
+                </a>
+
             </div>
 
         </div>
 
-    </section>
+    </div>
 
-    <footer>
-        <p>My STEM Learning Journey | Shreetej</p>
-    </footer>
+    <p class="gallery-hint">
+        ← Use the arrows or swipe to explore more projects →
+    </p>
+
+</section>
+
+<!-- SKILLS -->
+
+<section class="white-section" id="skills">
+
+    <h2 class="section-heading">Skills I'm Learning</h2>
+
+    <p class="section-description">
+        Skills I am developing through learning and building.
+    </p>
+
+    <div class="skills-grid">
+
+        <div class="skill-card">
+            <h3>Problem Solving</h3>
+            <p>
+                Learning to identify challenges and
+                find creative solutions.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Engineering</h3>
+            <p>
+                Exploring how machines, structures,
+                and vehicles work.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Technology</h3>
+            <p>
+                Exploring computers, robotics,
+                and digital tools.
+            </p>
+        </div>
+
+        <div class="skill-card">
+            <h3>Creativity</h3>
+            <p>
+                Turning ideas into models,
+                experiments, and projects.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+    <p>My STEM Learning Journey | Shreetej</p>
+</footer>
+
+<!-- SLIDING FUNCTION -->
+
+<script>
+
+function slideProjects(direction) {
+
+    const gallery = document.getElementById("projectGallery");
+
+    const card = gallery.querySelector(".project-card");
+
+    const gap = 22;
+
+    const amount = card.offsetWidth + gap;
+
+    gallery.scrollBy({
+        left: direction * amount,
+        behavior: "smooth"
+    });
+
+}
+
+</script>
 
 </body>
 </html>
